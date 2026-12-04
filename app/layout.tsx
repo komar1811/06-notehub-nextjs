@@ -10,7 +10,11 @@ export const metadata: Metadata = {
   description: "NoteHub — a simple and efficient app for managing notes",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+interface RootLayoutProps {
+  children: React.ReactNode;
+}
+
+export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="en">
       <body>
